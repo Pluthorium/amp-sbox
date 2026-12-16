@@ -1,0 +1,16 @@
+[
+  {
+    "UpdateStageName": "SteamCMD Download",
+    "UpdateSourcePlatform": "All",
+    "UpdateSource": "SteamCMD",
+    "UpdateSourceData": "1892930",
+    "UpdateSourceArgs": "590830"
+  },
+  {
+    "UpdateStageName": "Link Steam Client",
+    "UpdateSourcePlatform": "Linux",
+    "UpdateSource": "Executable",
+    "UpdateSourceData": "/bin/bash",
+    "UpdateSourceArgs": "-c \"mkdir -p ~/.steam/sdk64 && ln -sf {{$FullBaseDir}}../steamcmd/linux64/steamclient.so ~/.steam/sdk64/steamclient.so\""
+  }
+]
