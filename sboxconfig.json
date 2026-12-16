@@ -1,9 +1,10 @@
 [
     {
-        "DisplayName": "Gamemode",
+        "DisplayName": "Game Package",
         "Category": "Server Settings",
-        "Description": "Paket-ID des Spielmodus (z. B. facepunch.sandbox)",
-        "Keywords": "",
+        "Subcategory": "Basic",
+        "Description": "Package ident of the game to load (e.g. facepunch.sandbox). To also specify a starting map, enter both separated by a space: facepunch.sandbox facepunch.flatgrass. All lowercase.",
+        "Keywords": "game,package,gamemode,map",
         "FieldName": "game",
         "InputType": "text",
         "IsFlagArgument": false,
@@ -15,8 +16,9 @@
     {
         "DisplayName": "Server Name",
         "Category": "Server Settings",
-        "Description": "Name des Servers im Server-Browser",
-        "Keywords": "",
+        "Subcategory": "Basic",
+        "Description": "Hostname / lobby title that players see.",
+        "Keywords": "hostname,name,servername",
         "FieldName": "hostname",
         "InputType": "text",
         "IsFlagArgument": false,
@@ -26,15 +28,63 @@
         "EnumValues": {}
     },
     {
-        "DisplayName": "Steam SLT",
+        "DisplayName": "Steam Game Server Token",
         "Category": "Server Settings",
-        "Description": "Steam Game Server Login Token (App-ID 590830)",
-        "Keywords": "",
+        "Subcategory": "Basic",
+        "Description": "Optional Steam Game Server Login Token for a persistent Steam ID across restarts. Generate at https://steamcommunity.com/dev/managegameservers (App ID 1892930).",
+        "Keywords": "token,gslt,steam,identity",
         "FieldName": "net_game_server_token",
         "InputType": "password",
         "IsFlagArgument": false,
         "ParamFieldName": "net_game_server_token",
         "IncludeInCommandLine": true,
+        "DefaultValue": "",
+        "SkipIfEmpty": true,
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Workshop Collection ID",
+        "Category": "Workshop",
+        "Subcategory": "Content",
+        "Description": "Steam Workshop Collection ID to load (addons, maps, games). Find the ID in the collection URL. Leave empty to disable. Server downloads/updates the collection on start.",
+        "Keywords": "workshop,collection,addons,content",
+        "FieldName": "host_workshop_collection",
+        "InputType": "text",
+        "IsFlagArgument": false,
+        "ParamFieldName": "host_workshop_collection",
+        "IncludeInCommandLine": true,
+        "DefaultValue": "",
+        "SkipIfEmpty": true,
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Allow Local Connections",
+        "Category": "Server Settings",
+        "Subcategory": "Networking",
+        "Description": "Enable +net_allow_local 1. Opens a loopback TCP connection for testing multiple clients on the same machine (use 'connect local').",
+        "Keywords": "local,net_allow_local,testing",
+        "FieldName": "net_allow_local",
+        "InputType": "checkbox",
+        "IsFlagArgument": false,
+        "ParamFieldName": "net_allow_local",
+        "IncludeInCommandLine": true,
+        "DefaultValue": "0",
+        "EnumValues": {
+            "False": "0",
+            "True": "1"
+        }
+    },
+    {
+        "DisplayName": "Additional Launch Arguments",
+        "Category": "Advanced",
+        "Subcategory": "Command Line",
+        "Description": "Extra raw command line arguments appended at the end. Use for any other +convar or flags not covered above. Example: +some_setting value",
+        "Keywords": "custom,args,parameters,extra",
+        "FieldName": "CustomParameters",
+        "InputType": "text",
+        "IsFlagArgument": false,
+        "ParamFieldName": "",
+        "IncludeInCommandLine": false,
         "DefaultValue": "",
         "EnumValues": {}
     }
