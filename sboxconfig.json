@@ -61,7 +61,7 @@
     "DisplayName": "Steam Game Server Token",
     "Category": "Server Settings",
     "Subcategory": "Basic",
-    "Description": "Optional Steam Game Server Login Token for a persistent Steam ID across restarts. Generate at https://steamcommunity.com/dev/managegameservers using App ID 590830 (s&box client)."
+    "Description": "Optional Steam Game Server Login Token for a persistent Steam ID across restarts. Generate at https://steamcommunity.com/dev/managegameservers using App ID 590830 (s&box client).",
     "Keywords": "token,gslt,steam",
     "FieldName": "net_game_server_token",
     "InputType": "password",
