@@ -1,0 +1,16 @@
+[
+  {
+    "Protocol": 2,
+    "Port": 27015,
+    "Ref": "ApplicationPort1",
+    "Name": "Game Port",
+    "Description": "Primary game traffic port"
+  },
+  {
+    "Protocol": 2,
+    "Port": 27016,
+    "Ref": "ApplicationPort2",
+    "Name": "Query Port",
+    "Description": "Steam Query port"
+  }
+]

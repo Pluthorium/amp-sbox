@@ -1,0 +1,41 @@
+[
+    {
+        "DisplayName": "Gamemode",
+        "Category": "Server Settings",
+        "Description": "Paket-ID des Spielmodus (z. B. facepunch.sandbox)",
+        "Keywords": "",
+        "FieldName": "game",
+        "InputType": "text",
+        "IsFlagArgument": false,
+        "ParamFieldName": "game",
+        "IncludeInCommandLine": true,
+        "DefaultValue": "facepunch.sandbox",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Server Name",
+        "Category": "Server Settings",
+        "Description": "Name des Servers im Server-Browser",
+        "Keywords": "",
+        "FieldName": "hostname",
+        "InputType": "text",
+        "IsFlagArgument": false,
+        "ParamFieldName": "hostname",
+        "IncludeInCommandLine": true,
+        "DefaultValue": "My s&box Server",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Steam SLT",
+        "Category": "Server Settings",
+        "Description": "Steam Game Server Login Token (App-ID 590830)",
+        "Keywords": "",
+        "FieldName": "net_game_server_token",
+        "InputType": "password",
+        "IsFlagArgument": false,
+        "ParamFieldName": "net_game_server_token",
+        "IncludeInCommandLine": true,
+        "DefaultValue": "",
+        "EnumValues": {}
+    }
+]
